@@ -1,0 +1,226 @@
+.main-body{
+    width: 1520px;
+    height: 670px;
+    background-color: rgb(8, 21, 71);    
+}
+.bigger{
+    color:  rgb(236, 35, 179);
+    font-style: italic;
+}
+.smaller{
+    color: white;
+    font-style: normal;
+}
+.extra-sml{
+    color: white;
+}
+.pink{
+    background-color: rgb(236, 35, 179);
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    height: 50px;
+    width: 170px;
+    font-size: large;
+    border: none;
+}
+.pinks{
+        background-color: rgb(236, 35, 179);
+        border-radius: 15px;
+        text-decoration: none;
+        color: white;
+        height: 50px;
+        width: 170px;
+        font-size: large;
+        border: none;
+}
+.inner-body{
+ text-align: center;
+  padding-top: 250px;
+}
+
+/* job page */
+
+.job-body{
+    background-color: rgb(8, 21, 71);
+    display: flex;
+    width: 1520px;
+    height: 670px;
+}
+.card{
+    background-color: rgb(8, 21, 71);
+    border: 2px solid white;
+    height: 370px;
+}
+.inner-card{
+    display: flex;
+    justify-content: space-evenly;
+    width: 1520px;
+    padding-top: 17px;
+}
+.card-body{
+    width: 300px;
+}
+.active-btn{
+    border-radius: 7px;
+    border:1px solid green;
+    color: white;
+    background-color: rgb(22, 22, 177);
+    width: 155px;
+    height: 35px;
+    font-style:normal;
+}
+.card-title{
+    color: rgb(240, 176, 13);
+    padding-top: 7px;
+    font-size: 25px;
+    font-weight: 400;
+}
+.para{
+    display: flex;
+}
+.card-text{
+    color:white;
+    font-size: 20px;
+    font-weight: 300;
+}
+.card-second-text{
+    color:rgb(15, 173, 240) ;
+    font-size: 20px;
+    font-weight: 300;
+    padding-left: 5px;
+}
+.h6{
+    color: white;
+    padding-top: 10px;
+    font-size: 17px;
+}
+.btn-outline-success{
+    width: 250px;
+}
+.skills{
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 10px;
+}
+.inner-btn{
+    margin-bottom: 7px;
+}
+.login{
+    margin-top: 50px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+.login-title{
+    font-size: 32px;
+    font-weight: 300;
+    text-align: center;
+    margin-top: 10px;
+}
+.login-btn{
+    background-color:  rgb(232, 67, 185);
+    color: white;
+    border: none;
+    width: 75px;
+    height: 35px;
+    border-radius: 7px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+.login-body{
+     border: 3px solid rgb(3, 3, 51);
+    border-top: 7px solid rgb(3,3,51); 
+    border-bottom:0px solid rgb(3,3,51) ;
+    border-left: 3px solid rgb(3,3,51) ;;
+    border-right: 0px solid rgb(3,3,51) ;;
+    height: 240px;
+    width: 820px;
+    border-radius: 13px;
+}
+.input-group{
+    margin-top: 15px;
+    margin-left: 30px;
+    width: 755px;
+}
+.post-job-title{
+    font-size: 50px;
+    color: white;
+}
+.post-job-para{
+    font-size: 30px;
+    color: red;
+}
+.post-job-body{
+    background-color: rgb(8, 21, 71);
+    width: 1520px;
+    height: 670px;
+}
+.post-job-innerbody{
+    text-align: center;
+    justify-content: center;
+    padding-top: 270px;
+}
+
+.application{
+    border: 3px solid #f2c770;
+    background-color: rgb(244, 239, 235);
+    width: 1100px;
+    margin-left: 157px;
+    padding-top: 36px;
+    height: 510px;
+    border-radius: 7px;
+}
+.app-heading{
+    font-weight: 300;
+    color: green;
+    text-align: center;
+}
+.coding-heading{
+    font-size: 23px;
+    font-weight: 300;
+    padding-top: 15px;
+    padding-left: 17px;
+}
+.tech{
+   padding-left: 17px;
+}
+.location{
+    padding-left: 26px;
+}
+.lo1{
+    font-weight: 300;
+    font-size: 19px;
+}
+.fa-solid{
+   font-size: 18px;
+}
+.lo2{
+    color: rgb(238, 12, 211);
+    font-size: 19px;
+    font-weight: 300;
+}
+.inner-btn-app{
+    padding-left: 35px;
+    padding-top: 8px
+}
+.apply-btn{
+   border-radius: 7px;
+    background-color: rgb(19, 89, 241);
+    color: white;
+    width:170px;
+    height: 40px;
+    border: none;
+    margin-top: 10px;
+    margin-left: 32px;
+}
+.posted-btn{
+    border-radius: 7px;
+    background-color:rgb(4, 83, 4);
+    color: white;
+    width:250px;
+    height: 40px;
+    border: none;
+    margin-top: 17px;
+    margin-left: 12px;
+}
